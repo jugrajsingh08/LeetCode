@@ -58,3 +58,27 @@ A collection of Java solutions to LeetCode problems, organized by topic and patt
 ## Author
 
 **Jugraj Singh** — [GitHub](https://github.com/jugrajsingh08)
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/jugraj-008/LeetCode/tree/master/0279-perfect-squares) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/jugraj-008/LeetCode/tree/master/0279-perfect-squares) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/jugraj-008/LeetCode/tree/master/0279-perfect-squares) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/jugraj-008/LeetCode/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/jugraj-008/LeetCode/tree/master/0279-perfect-squares) |
+<!---LeetCode Topics End-->
