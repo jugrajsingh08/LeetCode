@@ -69,6 +69,7 @@ A collection of Java solutions to LeetCode problems, organized by topic and patt
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/jugrajsingh08/LeetCode/tree/main/0279-perfect-squares) |
+| [1143-longest-common-subsequence](https://github.com/jugraj-008/LeetCode/tree/master/1143-longest-common-subsequence) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -81,4 +82,12 @@ A collection of Java solutions to LeetCode problems, organized by topic and patt
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/jugrajsingh08/LeetCode/tree/main/0279-perfect-squares) |
+## String
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/jugraj-008/LeetCode/tree/master/1143-longest-common-subsequence) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/jugraj-008/LeetCode/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
