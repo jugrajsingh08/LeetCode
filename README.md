@@ -64,6 +64,7 @@ A collection of Java solutions to LeetCode problems, organized by topic and patt
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/jugraj-008/LeetCode/tree/master/0050-powx-n) |
 | [0279-perfect-squares](https://github.com/jugrajsingh08/LeetCode/tree/main/0279-perfect-squares) |
 ## Dynamic Programming
 |  |
@@ -90,4 +91,8 @@ A collection of Java solutions to LeetCode problems, organized by topic and patt
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/jugraj-008/LeetCode/tree/master/1143-longest-common-subsequence) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/jugraj-008/LeetCode/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
